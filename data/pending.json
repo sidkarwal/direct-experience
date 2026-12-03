@@ -10598,5 +10598,94 @@
     "date_found": "2026-11-30T17:44:41.965Z",
     "date_posted": null,
     "seeded_by": "automation"
+  },
+  {
+    "id": "arxiv-2612.04357v1",
+    "url": "https://arxiv.org/abs/2612.04357v1",
+    "headline": "Grounded Policy Learning for Computer Use Agents",
+    "description": "Multi-modal large language models have given rise to computer use agents (CUAs) that perceive screenshots and operate real desktop applications over long horizons. However, these agents frequently take actions that are plausible for the task at hand but not grounded in the given screen. We attribute...",
+    "source": "research",
+    "domain": "arxiv.org",
+    "tags": [
+      "research",
+      "nde-type"
+    ],
+    "quality_score": 5,
+    "upstream_score": 0,
+    "status": "pending",
+    "date_found": "2026-12-03T05:52:41.847Z",
+    "date_posted": null,
+    "seeded_by": "automation"
+  },
+  {
+    "id": "arxiv-2612.04356v1",
+    "url": "https://arxiv.org/abs/2612.04356v1",
+    "headline": "LoP3R: Long Sequence Panoramic 3D Reconstruction",
+    "description": "Panoramic cameras capture the full $360^\\circ$ surroundings in a single shot, allowing large environments to be scanned efficiently as long panoramic sequences. Existing methods reconstruct such sequences by projecting each panorama into perspective views and processing them in short chunks with fee...",
+    "source": "research",
+    "domain": "arxiv.org",
+    "tags": [
+      "research"
+    ],
+    "quality_score": 5,
+    "upstream_score": 0,
+    "status": "pending",
+    "date_found": "2026-12-03T05:52:41.847Z",
+    "date_posted": null,
+    "seeded_by": "automation"
+  },
+  {
+    "id": "arxiv-2612.04354v1",
+    "url": "https://arxiv.org/abs/2612.04354v1",
+    "headline": "Rover: Interaction-Preserving Video Reshooting",
+    "description": "Extending video reshooting from general scenes to object interactions requires preserving contact, motion, and object state across viewpoints. However, existing synchronized multi-view datasets offer limited coverage of interaction dynamics under diverse camera trajectories. We present Rover for int...",
+    "source": "research",
+    "domain": "arxiv.org",
+    "tags": [
+      "nde-type",
+      "research"
+    ],
+    "quality_score": 5,
+    "upstream_score": 0,
+    "status": "pending",
+    "date_found": "2026-12-03T05:52:41.847Z",
+    "date_posted": null,
+    "seeded_by": "automation"
+  },
+  {
+    "id": "arxiv-2612.04351v1",
+    "url": "https://arxiv.org/abs/2612.04351v1",
+    "headline": "Architecture-Agnostic Exascale Star-by-Star Simulation of Our Galaxy",
+    "description": "Resolving individual stars in simulations of the Milky Way (MW), where we live, is essential to understanding its formation and time evolution. Recent multi-wavelength, multi-modal observations have shown the detailed structures of the MW. Correspondingly, high-resolution simulations that resolve in...",
+    "source": "research",
+    "domain": "arxiv.org",
+    "tags": [
+      "research",
+      "nde-type"
+    ],
+    "quality_score": 5,
+    "upstream_score": 0,
+    "status": "pending",
+    "date_found": "2026-12-03T05:52:41.847Z",
+    "date_posted": null,
+    "seeded_by": "automation"
+  },
+  {
+    "id": "arxiv-2612.04345v1",
+    "url": "https://arxiv.org/abs/2612.04345v1",
+    "headline": "Flavor-incoherent Luttinger liquids from emergent paraparticles",
+    "description": "Long-standing results in quantum field theory imply that local measurements cannot reveal fundamental quantum particles with $R$-matrix exchange statistics (so-called ``paraparticles'') that differ from bosons or fermions. It was recently pointed out that this restriction does not apply to emergent ...",
+    "source": "research",
+    "domain": "arxiv.org",
+    "tags": [
+      "research",
+      "nde-type"
+    ],
+    "quality_score": 5,
+    "upstream_score": 0,
+    "status": "pending",
+    "date_found": "2026-12-03T05:52:41.847Z",
+    "date_posted": null,
+    "seeded_by": "automation"
   }
 ]
