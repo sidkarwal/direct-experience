@@ -10687,5 +10687,93 @@
     "date_found": "2026-12-03T05:52:41.847Z",
     "date_posted": null,
     "seeded_by": "automation"
+  },
+  {
+    "id": "arxiv-2612.06321v1",
+    "url": "https://arxiv.org/abs/2612.06321v1",
+    "headline": "Linear? Representation? Hypothesis?",
+    "description": "Uses of the linear representation hypothesis (LRH) combine different, often implicit assumptions about what \"linear\" and \"representation\" mean, yielding hypotheses with distinct empirical claims. Building on prior work, we develop a framework that organizes these claims into seven categories and def...",
+    "source": "research",
+    "domain": "arxiv.org",
+    "tags": [
+      "nde-type",
+      "research"
+    ],
+    "quality_score": 5,
+    "upstream_score": 0,
+    "status": "pending",
+    "date_found": "2026-12-04T06:33:35.065Z",
+    "date_posted": null,
+    "seeded_by": "automation"
+  },
+  {
+    "id": "arxiv-2612.06319v1",
+    "url": "https://arxiv.org/abs/2612.06319v1",
+    "headline": "Learning to Learn Experiential Knowledge",
+    "description": "Language models remain limited at improving across a stream of tasks by learning from experience. We study experiential knowledge accumulation: converting earlier task trajectories into reusable knowledge in free-form text that improves performance on later tasks. Although memory harnesses and workf...",
+    "source": "research",
+    "domain": "arxiv.org",
+    "tags": [
+      "research"
+    ],
+    "quality_score": 5,
+    "upstream_score": 0,
+    "status": "pending",
+    "date_found": "2026-12-04T06:33:35.065Z",
+    "date_posted": null,
+    "seeded_by": "automation"
+  },
+  {
+    "id": "arxiv-2612.06318v1",
+    "url": "https://arxiv.org/abs/2612.06318v1",
+    "headline": "LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
+    "description": "Feature caching accelerates Diffusion Transformers (DiTs) by reusing intermediate features across timesteps. Recently, forecasting-based methods have shown that module features evolve predictably across timesteps, enabling temporal extrapolation for feature forecasting. However, storing module-level...",
+    "source": "research",
+    "domain": "arxiv.org",
+    "tags": [
+      "research"
+    ],
+    "quality_score": 5,
+    "upstream_score": 0,
+    "status": "pending",
+    "date_found": "2026-12-04T06:33:35.065Z",
+    "date_posted": null,
+    "seeded_by": "automation"
+  },
+  {
+    "id": "arxiv-2612.06304v1",
+    "url": "https://arxiv.org/abs/2612.06304v1",
+    "headline": "MINDI: The Missing Instance Dimension in Visual Foundation Models",
+    "description": "Modern visual foundation models have demonstrated remarkable semantic representation capabilities. Yet, their dense features often lack the instance-level discrimination needed to separate individual objects, particularly those belonging to the same category. As a result, extracting instance-level p...",
+    "source": "research",
+    "domain": "arxiv.org",
+    "tags": [
+      "nde-type",
+      "cross-tradition",
+      "research"
+    ],
+    "quality_score": 5,
+    "upstream_score": 0,
+    "status": "pending",
+    "date_found": "2026-12-04T06:33:35.065Z",
+    "date_posted": null,
+    "seeded_by": "automation"
+  },
+  {
+    "id": "arxiv-2612.06291v1",
+    "url": "https://arxiv.org/abs/2612.06291v1",
+    "headline": "Generalized Sorting within an $O(\\log\\log n)$ Factor of Optimal",
+    "description": "In generalized sorting (Huang, Kannan, and Khanna, FOCS, 2011), one aims to order a set of $n$ vertices using a restricted set of comparisons specified by a known graph. The near-optimal algorithm of Khanna, Putterman, and Song (2026) solves this problem with $O(n \\log^4 n)$ expected comparisons whe...",
+    "source": "research",
+    "domain": "arxiv.org",
+    "tags": [
+      "research"
+    ],
+    "quality_score": 5,
+    "upstream_score": 0,
+    "status": "pending",
+    "date_found": "2026-12-04T06:33:35.065Z",
+    "date_posted": null,
+    "seeded_by": "automation"
   }
 ]
