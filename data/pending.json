@@ -10775,5 +10775,23 @@
     "date_found": "2026-12-04T06:33:35.065Z",
     "date_posted": null,
     "seeded_by": "automation"
+  },
+  {
+    "id": "arxiv-2612.06278v1",
+    "url": "https://arxiv.org/abs/2612.06278v1",
+    "headline": "Hypodifferential Descent for Strongly Convex Max-Functions: Constant Stepsize, Two-Phase Rates, and Metric Scaling",
+    "description": "Minimizing the pointwise maximum of a finite family of strongly convex and smooth functions is a central problem in nonsmooth optimization and worst-case machine learning. Existing first-order approaches face a fundamental dilemma: smoothing techniques, such as Nesterov smoothing, suffer from an app...",
+    "source": "research",
+    "domain": "arxiv.org",
+    "tags": [
+      "nde-type",
+      "research"
+    ],
+    "quality_score": 5,
+    "upstream_score": 0,
+    "status": "pending",
+    "date_found": "2026-12-05T14:52:59.502Z",
+    "date_posted": null,
+    "seeded_by": "automation"
   }
 ]
