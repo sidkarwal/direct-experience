@@ -10793,5 +10793,75 @@
     "date_found": "2026-12-05T14:52:59.502Z",
     "date_posted": null,
     "seeded_by": "automation"
+  },
+  {
+    "id": "arxiv-2612.06262v1",
+    "url": "https://arxiv.org/abs/2612.06262v1",
+    "headline": "Grounding consciousness, valence, and pain in the representational dynamics of neural and artificial systems",
+    "description": "The Dynamical Emergence Theory of consciousness (Moyal, Fekete, &amp; Edelman 2020) identifies a system's basic phenomenal experience with its self-diagnosis --- a process whereby the system's current state-space trajectory emerges as intrinsically qualitatively distinct from others that are possibl...",
+    "source": "research",
+    "domain": "arxiv.org",
+    "tags": [
+      "research",
+      "nde-type"
+    ],
+    "quality_score": 5,
+    "upstream_score": 0,
+    "status": "pending",
+    "date_found": "2026-12-06T14:51:45.011Z",
+    "date_posted": null,
+    "seeded_by": "automation"
+  },
+  {
+    "id": "arxiv-2612.01076v1",
+    "url": "https://arxiv.org/abs/2612.01076v1",
+    "headline": "Do AI Systems Zone Out? Functional Homeostasis and Graceful Degradation in LLM Agents under Cognitive Load",
+    "description": "A tired person staring out of a window is not processing the scene: the eyes are open, but the input is not handled. This paper asks whether large language model (LLM) agents have a functional analogue. We define functional homeostasis as observable signaling of incomplete processing, load regulatio...",
+    "source": "research",
+    "domain": "arxiv.org",
+    "tags": [
+      "nde-type",
+      "research"
+    ],
+    "quality_score": 5,
+    "upstream_score": 0,
+    "status": "pending",
+    "date_found": "2026-12-06T14:51:45.011Z",
+    "date_posted": null,
+    "seeded_by": "automation"
+  },
+  {
+    "id": "arxiv-2612.00121v1",
+    "url": "https://arxiv.org/abs/2612.00121v1",
+    "headline": "The Rights Monster: Legal, Ethical, and Scientific Problems with AI Personhood",
+    "description": "Human civilization rests on personhood. In an extensive investigation drawing upon neuroscience, philosophy, and law, we show how granting personhood to frontier AI systems would be both unjustified and disastrous. First, we examine if a new form of \"natural personhood\" is a fit for AI, identifying ...",
+    "source": "research",
+    "domain": "arxiv.org",
+    "tags": [
+      "research"
+    ],
+    "quality_score": 5,
+    "upstream_score": 0,
+    "status": "pending",
+    "date_found": "2026-12-06T14:51:45.012Z",
+    "date_posted": null,
+    "seeded_by": "automation"
+  },
+  {
+    "id": "arxiv-2611.41723v1",
+    "url": "https://arxiv.org/abs/2611.41723v1",
+    "headline": "The second half of harness design: from agents to Bots",
+    "description": "The second half of harness design is moving AI from agents organized around tasks to Bots that keep taking part in work across tasks. Bots are able to actively accumulate and correct past experience, adjust goals within their authorization, and build long-term collaborative relationships with people...",
+    "source": "research",
+    "domain": "arxiv.org",
+    "tags": [
+      "research"
+    ],
+    "quality_score": 5,
+    "upstream_score": 0,
+    "status": "pending",
+    "date_found": "2026-12-06T14:51:45.012Z",
+    "date_posted": null,
+    "seeded_by": "automation"
   }
 ]
