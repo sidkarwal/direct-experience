@@ -11131,5 +11131,77 @@
     "date_found": "2026-12-09T19:38:56.850Z",
     "date_posted": null,
     "seeded_by": "automation"
+  },
+  {
+    "id": "arxiv-2612.15303v1",
+    "url": "https://arxiv.org/abs/2612.15303v1",
+    "headline": "Can a Language Model Lose Its Global Workspace Without Changing Its Behavior?",
+    "description": "Recent research revealed signs of a global workspace within Claude. Global workspace theory says this is where information enters consciousness. In humans, it judges consciousness from brain activity, and experiments test these judgments using reports. Imagine part of the brain changes, but the repo...",
+    "source": "research",
+    "domain": "arxiv.org",
+    "tags": [
+      "nde-type",
+      "research"
+    ],
+    "quality_score": 5,
+    "upstream_score": 0,
+    "status": "pending",
+    "date_found": "2026-12-10T21:36:02.143Z",
+    "date_posted": null,
+    "seeded_by": "automation"
+  },
+  {
+    "id": "arxiv-2612.12413v1",
+    "url": "https://arxiv.org/abs/2612.12413v1",
+    "headline": "Probing the inner disks of previously unresolved Herbig stars with near-infrared interferometry",
+    "description": "The inner regions of protoplanetary disks around Herbig stars, where dust sublimates, require the milliarcsecond resolution of near-infrared interferometry. Previous surveys concentrated on the best-studied Herbig stars, so much of the known population has no resolved constraint on its inner disk. W...",
+    "source": "research",
+    "domain": "arxiv.org",
+    "tags": [
+      "research",
+      "nde-type"
+    ],
+    "quality_score": 5,
+    "upstream_score": 0,
+    "status": "pending",
+    "date_found": "2026-12-10T21:36:02.143Z",
+    "date_posted": null,
+    "seeded_by": "automation"
+  },
+  {
+    "id": "arxiv-2612.09258v1",
+    "url": "https://arxiv.org/abs/2612.09258v1",
+    "headline": "Capturing and Assessing Experimentally Altered States of Consciousness With Conversational Agents in Cognitive Neuroscience",
+    "description": "Large language models (LLMs) are increasingly used for psychological text analysis and as conversational agents in mental health settings. While LLM-powered agents have recently been deployed as automated interviewers in survey, clinical, and forensic settings, their use for capturing phenomenologic...",
+    "source": "research",
+    "domain": "arxiv.org",
+    "tags": [
+      "nde-type",
+      "research"
+    ],
+    "quality_score": 5,
+    "upstream_score": 0,
+    "status": "pending",
+    "date_found": "2026-12-10T21:36:02.144Z",
+    "date_posted": null,
+    "seeded_by": "automation"
+  },
+  {
+    "id": "arxiv-2612.11091v1",
+    "url": "https://arxiv.org/abs/2612.11091v1",
+    "headline": "Categorical Semantics of Ingressing Patterns",
+    "description": "In \"Ingressing Minds\" (Levin, Philosophies 11(5):161, 2026), Michael Levin proposes that organisms, synthetic biobots, and computational systems act as pointers through which substrate-independent patterns ingress into physical history -- yielding unselected \"free lunches\" while dissolving organism-...",
+    "source": "research",
+    "domain": "arxiv.org",
+    "tags": [
+      "research",
+      "nde-type"
+    ],
+    "quality_score": 5,
+    "upstream_score": 0,
+    "status": "pending",
+    "date_found": "2026-12-10T21:36:02.144Z",
+    "date_posted": null,
+    "seeded_by": "automation"
   }
 ]
