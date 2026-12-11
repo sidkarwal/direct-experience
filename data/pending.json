@@ -11203,5 +11203,97 @@
     "date_found": "2026-12-10T21:36:02.144Z",
     "date_posted": null,
     "seeded_by": "automation"
+  },
+  {
+    "id": "arxiv-2612.17347v1",
+    "url": "https://arxiv.org/abs/2612.17347v1",
+    "headline": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
+    "description": "Multimodal large language models (MLLMs) are now capable of leveraging external search tools for visual question answering. However, existing multimodal deep research systems still exhibit shallow multimodal reasoning. Current benchmarks typically rely on a single image, after which retrieval and re...",
+    "source": "research",
+    "domain": "arxiv.org",
+    "tags": [
+      "research"
+    ],
+    "quality_score": 5,
+    "upstream_score": 0,
+    "status": "pending",
+    "date_found": "2026-12-11T22:38:43.388Z",
+    "date_posted": null,
+    "seeded_by": "automation"
+  },
+  {
+    "id": "arxiv-2612.17346v1",
+    "url": "https://arxiv.org/abs/2612.17346v1",
+    "headline": "Code as Pixels: Language Model Programs for Better Image Diffusion",
+    "description": "Traditional computer graphics separates building a scene's layout and geometry from rendering it into pixels. By contrast, diffusion and flow-matching models dominate image generation and editing, yet struggle with text, layout, and structure. Natural language prompts cannot specify exact glyphs, co...",
+    "source": "research",
+    "domain": "arxiv.org",
+    "tags": [
+      "research",
+      "nde-type",
+      "cross-tradition"
+    ],
+    "quality_score": 5,
+    "upstream_score": 0,
+    "status": "pending",
+    "date_found": "2026-12-11T22:38:43.389Z",
+    "date_posted": null,
+    "seeded_by": "automation"
+  },
+  {
+    "id": "arxiv-2612.17342v1",
+    "url": "https://arxiv.org/abs/2612.17342v1",
+    "headline": "MAGE: Metric Agentic Geometry Estimation using Accidental Rulers",
+    "description": "Modern geometry estimation models can reliably recover relative scene geometry from an image or video, but often struggle to accurately estimate its metric scale. Learning to estimate scale accurately requires large amounts of real-world data, which are difficult to collect outside of controlled ind...",
+    "source": "research",
+    "domain": "arxiv.org",
+    "tags": [
+      "dark-night",
+      "nde-type",
+      "research"
+    ],
+    "quality_score": 5,
+    "upstream_score": 0,
+    "status": "pending",
+    "date_found": "2026-12-11T22:38:43.389Z",
+    "date_posted": null,
+    "seeded_by": "automation"
+  },
+  {
+    "id": "arxiv-2612.17343v1",
+    "url": "https://arxiv.org/abs/2612.17343v1",
+    "headline": "SoundingBoxes: What, When, and Where Sounds Occur in Videos",
+    "description": "Understanding the sounds in a video requires knowing what each sound is, when it occurs, and where it is coming from. Existing works address these questions through separate tasks, such as sound source localization, diarization, sound event detection, and captioning, leading to specialized models an...",
+    "source": "research",
+    "domain": "arxiv.org",
+    "tags": [
+      "research",
+      "nde-type"
+    ],
+    "quality_score": 5,
+    "upstream_score": 0,
+    "status": "pending",
+    "date_found": "2026-12-11T22:38:43.389Z",
+    "date_posted": null,
+    "seeded_by": "automation"
+  },
+  {
+    "id": "arxiv-2612.17341v1",
+    "url": "https://arxiv.org/abs/2612.17341v1",
+    "headline": "Nanocavity-enabled anti-Stokes initialisation of trions in quantum dots",
+    "description": "Anti-Stokes photoluminescence (asPL) from colloidal semiconductor quantum dots (QDs), where light appears at higher photon energy than an optical pump, has application in upconversion light harvesting, optical cooling, and sub-bandgap LED pumping. This phenomenon is important for both technological ...",
+    "source": "research",
+    "domain": "arxiv.org",
+    "tags": [
+      "research",
+      "jhana",
+      "nde-type"
+    ],
+    "quality_score": 5,
+    "upstream_score": 0,
+    "status": "pending",
+    "date_found": "2026-12-11T22:38:43.389Z",
+    "date_posted": null,
+    "seeded_by": "automation"
   }
 ]
