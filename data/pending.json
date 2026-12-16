@@ -11418,5 +11418,92 @@
     "date_found": "2026-12-13T20:35:38.252Z",
     "date_posted": null,
     "seeded_by": "automation"
+  },
+  {
+    "id": "arxiv-2612.22962v1",
+    "url": "https://arxiv.org/abs/2612.22962v1",
+    "headline": "SuperSafe: Safe Humanoid Whole-Body Control via Constrained Reinforcement Learning",
+    "description": "General and expressive humanoid whole-body control requires tracking diverse human motions while maintaining safety in the physical world. In this work, we present SuperSafe, a whole-body humanoid control framework that jointly synthesizes a safe tracking policy and its candidate forward invariant s...",
+    "source": "research",
+    "domain": "arxiv.org",
+    "tags": [
+      "research"
+    ],
+    "quality_score": 5,
+    "upstream_score": 0,
+    "status": "pending",
+    "date_found": "2026-12-16T01:43:30.319Z",
+    "date_posted": null,
+    "seeded_by": "automation"
+  },
+  {
+    "id": "arxiv-2612.22961v1",
+    "url": "https://arxiv.org/abs/2612.22961v1",
+    "headline": "A composite worldsheet axion in holographic QCD",
+    "description": "We study the worldsheet theory of the confining string in the Witten-Yang-Mills holographic model at large 't Hooft coupling $λ$, and identify its first massive excitations. Besides the two phonons, the fluctuations of the Green-Schwarz superstring at the tip of the cigar are massless Goldstone mode...",
+    "source": "research",
+    "domain": "arxiv.org",
+    "tags": [
+      "research"
+    ],
+    "quality_score": 5,
+    "upstream_score": 0,
+    "status": "pending",
+    "date_found": "2026-12-16T01:43:30.319Z",
+    "date_posted": null,
+    "seeded_by": "automation"
+  },
+  {
+    "id": "arxiv-2612.22957v1",
+    "url": "https://arxiv.org/abs/2612.22957v1",
+    "headline": "Giant three-point functions from supersymmetric D3-branes",
+    "description": "We propose a holographic description of non-extremal three-point functions of the heavy half-BPS operators in $\\mathcal{N}=4$ Supersymmetric Yang-Mills theory. We focus on giant graviton operators whose conformal dimensions are of order $N$. On the supergravity side we construct supersymmetric D3-br...",
+    "source": "research",
+    "domain": "arxiv.org",
+    "tags": [
+      "research"
+    ],
+    "quality_score": 5,
+    "upstream_score": 0,
+    "status": "pending",
+    "date_found": "2026-12-16T01:43:30.319Z",
+    "date_posted": null,
+    "seeded_by": "automation"
+  },
+  {
+    "id": "arxiv-2612.22953v1",
+    "url": "https://arxiv.org/abs/2612.22953v1",
+    "headline": "Provenance Tracing for World Models: Was This Agent Trained in My World Model?",
+    "description": "World models have become foundational environments for agent training, as training in imagination is more efficient than collecting expensive real-world interactions. However, no existing mechanism can verify whether a deployed agent originated from a specific world model. We propose DreamPrint, the...",
+    "source": "research",
+    "domain": "arxiv.org",
+    "tags": [
+      "research",
+      "nde-type"
+    ],
+    "quality_score": 5,
+    "upstream_score": 0,
+    "status": "pending",
+    "date_found": "2026-12-16T01:43:30.319Z",
+    "date_posted": null,
+    "seeded_by": "automation"
+  },
+  {
+    "id": "arxiv-2612.22951v1",
+    "url": "https://arxiv.org/abs/2612.22951v1",
+    "headline": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
+    "description": "We aim for a world that is not authored in advance but grows wherever the user goes. Such a just-in-time world must create new regions before the user arrives, respond to interactions, and keep evolving outside the current view. Video models generate realistic detail but keep no explicit world state...",
+    "source": "research",
+    "domain": "arxiv.org",
+    "tags": [
+      "nde-type",
+      "research"
+    ],
+    "quality_score": 5,
+    "upstream_score": 0,
+    "status": "pending",
+    "date_found": "2026-12-16T01:43:30.320Z",
+    "date_posted": null,
+    "seeded_by": "automation"
   }
 ]
