@@ -11505,5 +11505,94 @@
     "date_found": "2026-12-16T01:43:30.320Z",
     "date_posted": null,
     "seeded_by": "automation"
+  },
+  {
+    "id": "arxiv-2612.25150v1",
+    "url": "https://arxiv.org/abs/2612.25150v1",
+    "headline": "Soft cavity modes and the scalar response of a Schwarzschild star near the Buchdahl limit",
+    "description": "When is a low-frequency expansion enough to describe how a compact object responds to a wave? We study a massless scalar monopole in a constant-density Schwarzschild star approaching the Buchdahl limit, $2M/R=8/9-ε$. As the central redshift diverges, a tower of interior modes moves down to $ωR\\sim\\s...",
+    "source": "research",
+    "domain": "arxiv.org",
+    "tags": [
+      "research"
+    ],
+    "quality_score": 5,
+    "upstream_score": 0,
+    "status": "pending",
+    "date_found": "2026-12-16T16:28:23.551Z",
+    "date_posted": null,
+    "seeded_by": "automation"
+  },
+  {
+    "id": "arxiv-2612.25141v1",
+    "url": "https://arxiv.org/abs/2612.25141v1",
+    "headline": "SafeUMM: Safety Alignment of Unified Multimodal Models with Learned Refinement and Utility-Aware Rewards",
+    "description": "Unified multimodal models (UMMs) integrate multimodal understanding and image generation within a single model, but improving safety across both capabilities while preserving utility remains challenging. Our analysis shows that directly optimizing both tasks with GRPO and safety rewards improves und...",
+    "source": "research",
+    "domain": "arxiv.org",
+    "tags": [
+      "nde-type",
+      "research"
+    ],
+    "quality_score": 5,
+    "upstream_score": 0,
+    "status": "pending",
+    "date_found": "2026-12-16T16:28:23.551Z",
+    "date_posted": null,
+    "seeded_by": "automation"
+  },
+  {
+    "id": "arxiv-2612.25139v1",
+    "url": "https://arxiv.org/abs/2612.25139v1",
+    "headline": "BanDiT: Pruning Frozen Diffusion Transformers Once for Any Budget",
+    "description": "Diffusion Transformers (DiTs) incur high inference costs by evaluating a large network at every sampling step. Pruning reduces this cost, but existing methods either correct the pretrained weights separately for each target sparsity, or train the network itself to support several sparsities. We prop...",
+    "source": "research",
+    "domain": "arxiv.org",
+    "tags": [
+      "research",
+      "cross-tradition"
+    ],
+    "quality_score": 5,
+    "upstream_score": 0,
+    "status": "pending",
+    "date_found": "2026-12-16T16:28:23.552Z",
+    "date_posted": null,
+    "seeded_by": "automation"
+  },
+  {
+    "id": "arxiv-2612.25136v1",
+    "url": "https://arxiv.org/abs/2612.25136v1",
+    "headline": "OSKA: Open-Schema Skeleton Construction for Diverse Animal Anatomy",
+    "description": "Animal pose estimation typically localizes predefined anatomical landmarks, but the diversity of animal anatomy makes this assumption limiting. Different animals require different landmarks, connections, and skeletal representations. We introduce open-schema skeleton construction, a task in which th...",
+    "source": "research",
+    "domain": "arxiv.org",
+    "tags": [
+      "research"
+    ],
+    "quality_score": 5,
+    "upstream_score": 0,
+    "status": "pending",
+    "date_found": "2026-12-16T16:28:23.552Z",
+    "date_posted": null,
+    "seeded_by": "automation"
+  },
+  {
+    "id": "arxiv-2612.25135v1",
+    "url": "https://arxiv.org/abs/2612.25135v1",
+    "headline": "The Case for Machine Cognition",
+    "description": "Learnt artificial systems now display capabilities that invite cognitive description (analogy, planning, apparent theory of mind) alongside failures that no human or animal would show. Research on these systems spans machine learning, psychology, neuroscience, linguistics, and philosophy, each with ...",
+    "source": "research",
+    "domain": "arxiv.org",
+    "tags": [
+      "dark-night",
+      "nde-type",
+      "research"
+    ],
+    "quality_score": 5,
+    "upstream_score": 0,
+    "status": "pending",
+    "date_found": "2026-12-16T16:28:23.552Z",
+    "date_posted": null,
+    "seeded_by": "automation"
   }
 ]
