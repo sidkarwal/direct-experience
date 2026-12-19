@@ -11663,5 +11663,93 @@
     "date_found": "2026-12-18T11:45:09.344Z",
     "date_posted": null,
     "seeded_by": "automation"
+  },
+  {
+    "id": "arxiv-2612.29444v1",
+    "url": "https://arxiv.org/abs/2612.29444v1",
+    "headline": "Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring",
+    "description": "Video world models require many expensive neural evaluations along their sampling trajectories. Caching skips some of them, but each approximate output alters the subsequent trajectory, and its error is unobservable precisely when the evaluation is skipped. We introduce the Defect-Adaptive Reanchori...",
+    "source": "research",
+    "domain": "arxiv.org",
+    "tags": [
+      "research"
+    ],
+    "quality_score": 5,
+    "upstream_score": 0,
+    "status": "pending",
+    "date_found": "2026-12-19T11:13:03.959Z",
+    "date_posted": null,
+    "seeded_by": "automation"
+  },
+  {
+    "id": "arxiv-2612.29440v1",
+    "url": "https://arxiv.org/abs/2612.29440v1",
+    "headline": "Algebraic structures from lattice surgery on Hopf-algebra surface codes",
+    "description": "Lattice surgery implements logical operations on encoded qubits by merging and splitting surface-code patches. For a fixed two-dimensional quantum-double model based on a finite-dimensional $C^*$-Hopf algebra $H$, we consider a rectangular patch with alternating rough and smooth boundaries. The merg...",
+    "source": "research",
+    "domain": "arxiv.org",
+    "tags": [
+      "research",
+      "nde-type"
+    ],
+    "quality_score": 5,
+    "upstream_score": 0,
+    "status": "pending",
+    "date_found": "2026-12-19T11:13:03.960Z",
+    "date_posted": null,
+    "seeded_by": "automation"
+  },
+  {
+    "id": "arxiv-2612.29438v1",
+    "url": "https://arxiv.org/abs/2612.29438v1",
+    "headline": "Stirring the Heart of the Fountain: JWST's View of Black Hole-Driven Jets, Shocks, and Star Formation in Abell 2597",
+    "description": "Mechanical feedback from supermassive black holes offsets much of the radiative cooling in cool-core galaxy clusters, but how this feedback couples to the gas that has already condensed remains poorly understood. We investigate this coupling using JWST MIRI/MRS and NIRSpec spectroscopy of warm molec...",
+    "source": "research",
+    "domain": "arxiv.org",
+    "tags": [
+      "research",
+      "nde-type"
+    ],
+    "quality_score": 5,
+    "upstream_score": 0,
+    "status": "pending",
+    "date_found": "2026-12-19T11:13:03.960Z",
+    "date_posted": null,
+    "seeded_by": "automation"
+  },
+  {
+    "id": "arxiv-2612.29429v1",
+    "url": "https://arxiv.org/abs/2612.29429v1",
+    "headline": "Hybrid Analytic Differentiability for Physics Simulation",
+    "description": "GPU-batched differentiable simulators usually obtain gradients through source-to-source auto-differentiation of the forward dynamics, implemented as operations in a tensor framework. Obtaining stable gradients this way can require ad hoc smoothing and modifications of the dynamics, solver, or integr...",
+    "source": "research",
+    "domain": "arxiv.org",
+    "tags": [
+      "research"
+    ],
+    "quality_score": 5,
+    "upstream_score": 0,
+    "status": "pending",
+    "date_found": "2026-12-19T11:13:03.960Z",
+    "date_posted": null,
+    "seeded_by": "automation"
+  },
+  {
+    "id": "arxiv-2612.29425v1",
+    "url": "https://arxiv.org/abs/2612.29425v1",
+    "headline": "Mixed electric-magnetic basis for Hamiltonian SU(3) simulations",
+    "description": "Hamiltonian lattice simulations of non-Abelian gauge theories near the continuum limit require resolving low-energy wave functions which have appreciable support over a large number of electric eigenstates. Consequently, conventional electric basis truncations become increasingly inefficient at weak...",
+    "source": "research",
+    "domain": "arxiv.org",
+    "tags": [
+      "dark-night",
+      "research"
+    ],
+    "quality_score": 5,
+    "upstream_score": 0,
+    "status": "pending",
+    "date_found": "2026-12-19T11:13:03.960Z",
+    "date_posted": null,
+    "seeded_by": "automation"
   }
 ]
