@@ -11911,5 +11911,41 @@
     "date_found": "2026-12-21T13:47:38.828Z",
     "date_posted": null,
     "seeded_by": "automation"
+  },
+  {
+    "id": "arxiv-2612.30941v1",
+    "url": "https://arxiv.org/abs/2612.30941v1",
+    "headline": "Ideal elements in mathematics and Persian Sufi poetry",
+    "description": "Kummer introduced deal numbers to restore unique factorization in rings of cyclotomic integers, and Dedekind later made them precise as ideals: sets of ordinary numbers standing in for a missing one. Dedekind used the same idea to construct the real numbers from the rationals via cuts. We explore th...",
+    "source": "research",
+    "domain": "arxiv.org",
+    "tags": [
+      "research",
+      "nde-type",
+      "cross-tradition"
+    ],
+    "quality_score": 5,
+    "upstream_score": 0,
+    "status": "pending",
+    "date_found": "2026-12-22T13:10:08.088Z",
+    "date_posted": null,
+    "seeded_by": "automation"
+  },
+  {
+    "id": "arxiv-2612.26960v2",
+    "url": "https://arxiv.org/abs/2612.26960v2",
+    "headline": "Generative Artificial Intelligence",
+    "description": "This Element offers a philosophical analysis of generative artificial intelligence, with a focus on language models and their variants. Rather than meeting these systems with uncritical enthusiasm or blanket dismissal, we evaluate them against explicit criteria, drawing on three sources of evidence:...",
+    "source": "research",
+    "domain": "arxiv.org",
+    "tags": [
+      "research"
+    ],
+    "quality_score": 5,
+    "upstream_score": 0,
+    "status": "pending",
+    "date_found": "2026-12-22T13:10:08.088Z",
+    "date_posted": null,
+    "seeded_by": "automation"
   }
 ]
