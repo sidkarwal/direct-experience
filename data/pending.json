@@ -11947,5 +11947,93 @@
     "date_found": "2026-12-22T13:10:08.088Z",
     "date_posted": null,
     "seeded_by": "automation"
+  },
+  {
+    "id": "arxiv-2612.37752v1",
+    "url": "https://arxiv.org/abs/2612.37752v1",
+    "headline": "CoWTracker2: Motion-Aware Sparse Point Tracking by Warping",
+    "description": "Feature warping has emerged as an excellent alternative to correlation volumes for dense point tracking. Yet many applications need tracks for only a few points, which sparse trackers provide more efficiently, flexibly and precisely. We thus introduce CoWTracker2, which ports warping to sparse track...",
+    "source": "research",
+    "domain": "arxiv.org",
+    "tags": [
+      "research"
+    ],
+    "quality_score": 5,
+    "upstream_score": 0,
+    "status": "pending",
+    "date_found": "2026-12-23T12:51:56.699Z",
+    "date_posted": null,
+    "seeded_by": "automation"
+  },
+  {
+    "id": "arxiv-2612.37750v1",
+    "url": "https://arxiv.org/abs/2612.37750v1",
+    "headline": "Testing the classicality of spin at particle colliders",
+    "description": "We identify a nontrivial superset of classical local hidden-variable theories (LHVTs) of spin correlations between decaying particles. Using Spekkens' notion of measurement noncontextuality, we argue that requiring an LHVT of well-studied spin-$J$ particles to be classical restricts every response f...",
+    "source": "research",
+    "domain": "arxiv.org",
+    "tags": [
+      "research"
+    ],
+    "quality_score": 5,
+    "upstream_score": 0,
+    "status": "pending",
+    "date_found": "2026-12-23T12:51:56.699Z",
+    "date_posted": null,
+    "seeded_by": "automation"
+  },
+  {
+    "id": "arxiv-2612.37741v1",
+    "url": "https://arxiv.org/abs/2612.37741v1",
+    "headline": "Symmetry-Enhanced Detection of Entanglement in Quantum Spin Systems",
+    "description": "Entanglement depth measures how many microscopic degrees of freedom must be entangled together to account for quantum correlations. The quantum Fisher information (QFI) provides one of the few experimentally available routes from a measured response to a witness of entanglement depth. In this letter...",
+    "source": "research",
+    "domain": "arxiv.org",
+    "tags": [
+      "research"
+    ],
+    "quality_score": 5,
+    "upstream_score": 0,
+    "status": "pending",
+    "date_found": "2026-12-23T12:51:56.700Z",
+    "date_posted": null,
+    "seeded_by": "automation"
+  },
+  {
+    "id": "arxiv-2612.37739v1",
+    "url": "https://arxiv.org/abs/2612.37739v1",
+    "headline": "Personalized Flow Matching with Dual Preference Dynamics for Sequential Recommendation",
+    "description": "Generative models have shown strong promise in sequential recommendation by casting next-item prediction as transporting a probability distribution toward the target item, offering richer expressiveness than discriminative recommenders. However, most existing generative recommenders share two limita...",
+    "source": "research",
+    "domain": "arxiv.org",
+    "tags": [
+      "nde-type",
+      "research"
+    ],
+    "quality_score": 5,
+    "upstream_score": 0,
+    "status": "pending",
+    "date_found": "2026-12-23T12:51:56.700Z",
+    "date_posted": null,
+    "seeded_by": "automation"
+  },
+  {
+    "id": "arxiv-2612.37737v1",
+    "url": "https://arxiv.org/abs/2612.37737v1",
+    "headline": "VOVR: Effective Vision-Only Video Restoration",
+    "description": "Most existing generative video super-resolution (VSR) or video restoration (VR) methods are adapted from text-to-image (T2I) or text-to-video (T2V) diffusion models pretrained on large-scale text-visual data. However, these models often suffer from issues of temporal consistency (e.g., T2I-based met...",
+    "source": "research",
+    "domain": "arxiv.org",
+    "tags": [
+      "dark-night",
+      "nde-type",
+      "research"
+    ],
+    "quality_score": 5,
+    "upstream_score": 0,
+    "status": "pending",
+    "date_found": "2026-12-23T12:51:56.700Z",
+    "date_posted": null,
+    "seeded_by": "automation"
   }
 ]
