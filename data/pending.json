@@ -12337,5 +12337,41 @@
     "date_found": "2026-12-27T12:19:58.327Z",
     "date_posted": null,
     "seeded_by": "automation"
+  },
+  {
+    "id": "arxiv-2612.41450v1",
+    "url": "https://arxiv.org/abs/2612.41450v1",
+    "headline": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+    "description": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term way to realize this l...",
+    "source": "research",
+    "domain": "arxiv.org",
+    "tags": [
+      "nde-type",
+      "research"
+    ],
+    "quality_score": 5,
+    "upstream_score": 0,
+    "status": "pending",
+    "date_found": "2026-12-28T15:04:20.677Z",
+    "date_posted": null,
+    "seeded_by": "automation"
+  },
+  {
+    "id": "arxiv-2612.41440v1",
+    "url": "https://arxiv.org/abs/2612.41440v1",
+    "headline": "Near-Minimum Cuts and Minimum Cuts in Weighted Graphs: Structure and Deterministic Linear-Time Algorithms",
+    "description": "By the classical cactus theorem, the vertices of a weighted undirected graph can be arranged on a circle so that each side of every minimum cut forms an arc. A single circular order may no longer suffice even for cuts arbitrarily close to the minimum. We show that four circular orders suffice for ne...",
+    "source": "research",
+    "domain": "arxiv.org",
+    "tags": [
+      "research",
+      "nde-type"
+    ],
+    "quality_score": 5,
+    "upstream_score": 0,
+    "status": "pending",
+    "date_found": "2026-12-28T15:04:20.678Z",
+    "date_posted": null,
+    "seeded_by": "automation"
   }
 ]
