@@ -12373,5 +12373,40 @@
     "date_found": "2026-12-28T15:04:20.678Z",
     "date_posted": null,
     "seeded_by": "automation"
+  },
+  {
+    "id": "arxiv-2612.45740v1",
+    "url": "https://arxiv.org/abs/2612.45740v1",
+    "headline": "Neo-Vitalist Intuitions About AI Consciousness",
+    "description": "Some authors argue that current AI is not conscious, or may never be, because consciousness requires biological substrates. But showing that the brain's substrate matters does not by itself challenge computational functionalism. Nor does identifying common misconceptions about computation, or limita...",
+    "source": "research",
+    "domain": "arxiv.org",
+    "tags": [
+      "nde-type",
+      "research"
+    ],
+    "quality_score": 5,
+    "upstream_score": 0,
+    "status": "pending",
+    "date_found": "2026-12-30T13:23:00.378Z",
+    "date_posted": null,
+    "seeded_by": "automation"
+  },
+  {
+    "id": "arxiv-2612.45134v1",
+    "url": "https://arxiv.org/abs/2612.45134v1",
+    "headline": "Consciousness in the Light of a Theory of Brain Function",
+    "description": "This conceptual article argues that consistency is a central principle of brain function and a bridge between neural activity and consciousness. Drawing on the Cooperative Net Architecture, it describes how mutually supportive neural patterns can stabilize representations, link sensory information a...",
+    "source": "research",
+    "domain": "arxiv.org",
+    "tags": [
+      "research"
+    ],
+    "quality_score": 5,
+    "upstream_score": 0,
+    "status": "pending",
+    "date_found": "2026-12-30T13:23:00.378Z",
+    "date_posted": null,
+    "seeded_by": "automation"
   }
 ]
