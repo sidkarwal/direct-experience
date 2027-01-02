@@ -12497,5 +12497,96 @@
     "date_found": "2026-12-31T13:39:08.252Z",
     "date_posted": null,
     "seeded_by": "automation"
+  },
+  {
+    "id": "arxiv-2612.51197v1",
+    "url": "https://arxiv.org/abs/2612.51197v1",
+    "headline": "WorldRW: Consistent Long-Range World Generation by Learning to Read and Write an Online 3D Gaussian Scene",
+    "description": "Video world models can turn a single image into a long, camera-controlled exploration, but keeping the generated world consistent as it is extended remains difficult. This requires a memory of what has been generated, yet existing memories either hold no explicit scene or are accumulated from per-fr...",
+    "source": "research",
+    "domain": "arxiv.org",
+    "tags": [
+      "dark-night",
+      "nde-type",
+      "research"
+    ],
+    "quality_score": 5,
+    "upstream_score": 0,
+    "status": "pending",
+    "date_found": "2027-01-02T12:46:56.471Z",
+    "date_posted": null,
+    "seeded_by": "automation"
+  },
+  {
+    "id": "arxiv-2612.51192v1",
+    "url": "https://arxiv.org/abs/2612.51192v1",
+    "headline": "DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models",
+    "description": "We aim to unlock the full potential of world-action models (WAMs) in transferring their rich video knowledge of physical interactions and language grounding to robotic actions, particularly for generalization to unseen tasks. Our approach builds on two insights: (1) adapting WAMs to imagine successf...",
+    "source": "research",
+    "domain": "arxiv.org",
+    "tags": [
+      "nde-type",
+      "research"
+    ],
+    "quality_score": 5,
+    "upstream_score": 0,
+    "status": "pending",
+    "date_found": "2027-01-02T12:46:56.471Z",
+    "date_posted": null,
+    "seeded_by": "automation"
+  },
+  {
+    "id": "arxiv-2612.51154v1",
+    "url": "https://arxiv.org/abs/2612.51154v1",
+    "headline": "Neutrino Mass Sum Rules from Koide-Constrained Lepton Textures",
+    "description": "Recently, Strumia and, independently, Saad constructed lepton mass textures by imposing Koide-type constraints.\n  We show that their strict requirements endow the neutrino mass spectrum resulting from full-rank mass matrices with a remarkably high degree of algebraic symmetry, generating a set of us...",
+    "source": "research",
+    "domain": "arxiv.org",
+    "tags": [
+      "nde-type",
+      "research",
+      "teaching"
+    ],
+    "quality_score": 5,
+    "upstream_score": 0,
+    "status": "pending",
+    "date_found": "2027-01-02T12:46:56.471Z",
+    "date_posted": null,
+    "seeded_by": "automation"
+  },
+  {
+    "id": "arxiv-2612.51147v1",
+    "url": "https://arxiv.org/abs/2612.51147v1",
+    "headline": "When Features Need Supervision: Optimal Community Recovery via Adaptive Data Fusion under Unknown Sub-Gaussian Noise",
+    "description": "In modern data analysis, a single source of noisy observations is often insufficient, making data fusion essential. In clustering, for instance, multimodal sub-Gaussian noise can split each community into sub-clusters whose grouping is unidentifiable from features alone, requiring a second source su...",
+    "source": "research",
+    "domain": "arxiv.org",
+    "tags": [
+      "nde-type",
+      "research"
+    ],
+    "quality_score": 5,
+    "upstream_score": 0,
+    "status": "pending",
+    "date_found": "2027-01-02T12:46:56.472Z",
+    "date_posted": null,
+    "seeded_by": "automation"
+  },
+  {
+    "id": "arxiv-2612.51139v1",
+    "url": "https://arxiv.org/abs/2612.51139v1",
+    "headline": "LEGO SAM: Segment Any LEGO Model through Chain of Disassembly",
+    "description": "This paper introduces LEGO SAM, the first 3D segmentation framework for partitioning LEGO models into semantic parts. To start, we formulate LEGO segmentation at atom level with our generalized LEGO-Atomizer to bypass ambiguities in brick-level semantics. We then design a training-free Chain-of-Disa...",
+    "source": "research",
+    "domain": "arxiv.org",
+    "tags": [
+      "research"
+    ],
+    "quality_score": 5,
+    "upstream_score": 0,
+    "status": "pending",
+    "date_found": "2027-01-02T12:46:56.472Z",
+    "date_posted": null,
+    "seeded_by": "automation"
   }
 ]
